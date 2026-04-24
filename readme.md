@@ -197,7 +197,7 @@ This project demonstrates a **hybrid ALPR system** combining classical computer 
 
 ## 👨‍💻 Author
 
-**Prasad Rajendra Pawar**
+**Vinayak Prabhakar Pawara**
 BTech CSE (AI-ML)
 Pimpri Chinchwad College of Engineering
 
